@@ -172,6 +172,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const isProduction = isProductionDomain();
+  const siteUrl = getSiteUrl();
 
   return (
     <html
@@ -192,7 +193,7 @@ export default function RootLayout({
                   '@type': 'WebSite',
                   name: '지역자산역량지수(KLACI) - Korea Local Asset Competency Index',
                   alternateName: '지역자산역량지수(KLACI) - Korea Local Asset Competency Index',
-                  url: 'https://klaci.kr',
+                  url: siteUrl,
                 }),
               }}
             />

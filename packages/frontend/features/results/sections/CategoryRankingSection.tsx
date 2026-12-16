@@ -185,7 +185,7 @@ const CategoryRankingSection = () => {
                   backgroundColor: '#DEE2E6',
                 }}
               >
-                핵심범주와 세부지표별 설명은 PC버전 웹사이트(klaci.kr)에서 확인하실 수 있습니다.
+                핵심범주와 세부지표별 설명은 PC버전 웹사이트(v1.klaci.kr)에서 확인하실 수 있습니다.
               </div>
             </div>
 

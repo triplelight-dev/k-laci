@@ -118,7 +118,7 @@ export class EmailService {
             <div style="border-top: 1px solid #eee; margin: 0 -40px 35px -40px;"></div>
             <div style="text-align: center; margin-top: 15px;">
               <p style="color: #999; font-size: 12px; margin: 0 0 5px 0;">
-                이 메일은 <a href="http://klaci.kr" style="color: #667eea; text-decoration: none;">http://klaci.kr</a> 회원가입 인증을 위해 발송되었습니다.
+                이 메일은 <a href="https://v1.klaci.kr" style="color: #667eea; text-decoration: none;">https://v1.klaci.kr</a> 회원가입 인증을 위해 발송되었습니다.
               </p>
               <p style="color: #999; font-size: 12px; margin: 0;">
                 문의사항이 있는 경우 <a href="mailto:klaci@triplelight.co" style="color: #667eea; text-decoration: none;">klaci@triplelight.co</a>로 메일을 보내주세요.
