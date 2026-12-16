@@ -249,7 +249,7 @@ export default function MySection({
             backgroundColor: '#DEE2E6'
           }}
         >
-          자세한 서비스 소개는 PC버전 웹사이트(klaci.kr)에서 확인하실 수 있습니다.
+          자세한 서비스 소개는 PC버전 웹사이트(v1.klaci.kr)에서 확인하실 수 있습니다.
         </div>
 
         {isLoggedIn && (

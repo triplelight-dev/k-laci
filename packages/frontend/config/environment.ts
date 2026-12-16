@@ -48,11 +48,11 @@ export const getSiteUrl = () => {
   
   switch (env) {
     case 'production':
-      return 'https://klaci.kr';
+      return 'https://v1.klaci.kr';
     case 'development':
       return 'https://dev.klaci.kr';
     default:
-      return 'https://klaci.kr';
+      return 'https://v1.klaci.kr';
   }
 };
 
